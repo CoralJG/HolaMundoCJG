@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HolaMundoCJG</string>
+    <string name="saludo_inicial">Introduce tu nombre:</string>
+    <string name="boton_saludar">Saludar</string>
+</resources>
